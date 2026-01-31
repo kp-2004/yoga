@@ -1,0 +1,73 @@
+/* Hero.css */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 10%;
+    background-color: #f5ebe0;
+  }
+  
+  .hero-content {
+    max-width: 50%;
+  }
+  
+  .hero-content h4 {
+    color: #e27d60;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .hero-content h1 span {
+    color: #e27d60;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+    color: #666;
+    margin-top: 1rem;
+    line-height: 1.6;
+  }
+  
+  .cta-button {
+    margin-top: 1.5rem;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    background-color: #e27d60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .cta-button:hover {
+    background-color: #d66a50;
+  }
+  
+  .hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  @media (max-width: 768px) {
+    .hero {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .hero-content {
+      max-width: 100%;
+    }
+  
+    .hero-image {
+      margin-top: 2rem;
+    }
+  }
+  

@@ -1,0 +1,89 @@
+/* SignUp.css */
+
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5ebe0;
+  }
+  
+  .signup-container .signup-box {
+    display: flex;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    width: 800px;
+  }
+  
+  .signup-container .signup-left {
+    flex: 1;
+    background: url("D:\work\yoga_website\yoga\src\assets\yoga_pose4.jpg") no-repeat center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px;
+  }
+  
+  .signup-container .signup-right {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .signup-container .input-group {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .signup-container  input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .signup-container  .terms {
+    
+    font-size: 14px;
+  }
+  
+  .signup-container .terms a {
+    color: #6a5acd;
+    margin-left: 5px;
+  }
+  
+  .signup-container .signup-btn, .signup-container .google-btn {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .signup-container  .signup-btn {
+    background-color: #ff5733;
+    color: white;
+  }
+  
+  .signup-container .google-btn {
+    background-color: white;
+    border: 1px solid #ccc;
+  }
+  @media (max-width: 768px){
+    .signup-container .signup-box{
+      background-color: transparent;
+      border: none;
+      box-shadow: none;
+    }
+    .signup-container .signup-left{
+      display: none;
+    }
+  }

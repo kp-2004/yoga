@@ -1,0 +1,93 @@
+/* Login.css */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5ebe0;
+  }
+  
+  .login-container .login-box {
+    display: flex;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    width: 800px;
+  }
+  
+  .login-container  .login-left {
+    flex: 1;
+    background: url("D:\work\yoga_website\yoga\src\assets\yoga_pose5.jpg") no-repeat center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px;
+  }
+  
+  .login-container .login-right {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .login-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .login-container .options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  }
+  
+  .login-container .options a {
+    color: #6a5acd;
+  }
+  
+  .login-container .login-btn {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 10px 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff5733;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .login-container .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .login-container .social-icons button {
+    margin: 50px;
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  @media (max-width: 768px){
+    .login-container  .login-left{
+      display: none;
+    }
+   
+    .login-container .login-box{
+      background-color: transparent;
+      border: none;
+      box-shadow: none;
+    }
+  }
+  
